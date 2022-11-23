@@ -5,7 +5,7 @@ And when it comes to buying wooden tables or furniture online, when considering 
 
 
 
-Make the most of your space - Wooden Tables Online in India
+Make the most of your space - [Wooden Tables Online in India](https://sandcolour.com/)
 It is annoying to have odd pieces in the corner of your room that sticks out like a sore thumb because they don't match your interior design. Our bespoke wooden tables can take care of your room space uniquely. 
 Who else doesn't like attention? Everyone strives to have it, and surely you want your home to be attractive too. If you are on this side, choosing wooden furniture from our collection is your way out. Our tables provide the best look and are durable and environmentally friendly. Keeping wood furniture gives a timeless look to your home. 
 Whether it's rectangular, square or round, the coffee tables can be contemporary, industrial or Scandinavian, depending on your preference. You can use it with or without drawers as a side table or a sofa end table. 
@@ -13,7 +13,7 @@ You may have a wall you want to fill or a space that is too empty for your linki
 
 
 
-Check for quality 
+## Check for quality 
 When buying new furniture, you face a choice. Buy something fast, cheap and easy OR invest in something that will endure and hold up over the long term. Sometimes that 1-2 year-end table is "good enough" and will get the job done. But you are ready for a unique piece in your home - e.g.  Statement dining table that is the focal point of the space and your family will sit at every night - you may be asking yourself - what exactly defines ”quality", and where do I start? 
 Look for cracks and voids 
 Anyone can identify a break, a scratch, or a stain. But judging whether a piece is likely to last two years or twenty — just by looking at it is no small feat. If your furniture, such as a table, has a lot of imperfections, like visible cracks, it means that the wood is weaker in those areas. We take care of all these aspects to give you tables that will last you lifelong. 
@@ -31,4 +31,5 @@ Don't compromise comfort
 Home or office, comfort should be the prime objective of any living space. 
 Whether coffee or spending time with family, at the office or on the deck, furniture is an integral part of your everyday life and makes your house a home. Comfort should be the primary consideration. We take special care and ensure perfect dimensions in tables and other pieces of furniture. For instance, the dining tables and chairs are crafted perfectly with the intense geometry that goes into making furniture. The coffee tables are at the perfect height, with perfect dimensions matching your sofa height and other accent furniture. 
 Furniture is all about luxury and comfort that is unique to your lifestyle. We ensure you get that at fair value that will last a lifetime.
+
 
